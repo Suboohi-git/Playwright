@@ -1,0 +1,23 @@
+{
+  "name": "playwrightassingment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:headed": "npx playwright test --headed",
+    "test:headless": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui.spec.js",
+    "test:api": "npx playwright test tests/api.spec.js",
+    "test:hello": "npx playwright test tests/hello-world.spec.js",
+    "test:Parallel": "npx playwright test tests/ui.spec.js --headed --workers=3",
+    "test:Sequential": "npx playwright test tests/ui.spec.js --workers=1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "playwright": "^1.56.1"
+  }
+}

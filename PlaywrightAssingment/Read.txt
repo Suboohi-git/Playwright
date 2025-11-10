@@ -1,0 +1,10 @@
+How to run the script:
+npm run test:headed ---- to run all test in headed
+npm run test:headless ---- to run all test in headless
+npm run test:ui ---- to run ui file
+npm run test:hello ---- to run hello-world file
+npm run test:ui ---- to run ui file
+npm run test:Parallel ---- to run ui test in parallel
+npm run test:Sequential ---- to run ui test in Sequential
+
+    
